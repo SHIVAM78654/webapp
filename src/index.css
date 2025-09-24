@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body, html, * {
+  cursor: default !important;
+}
+
+/* Force default cursor for all text elements */
+p, span, h1, h2, h3, h4, h5, h6, a, li, td, th, label, div {
+  cursor: default !important;
+}
